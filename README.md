@@ -1,6 +1,6 @@
 Shape-Based Educational Game
 
- Project Overview
+Project Overview
 The Shape-Based Game is an interactive educational application developed for students of classes 6 to 12 to help them understand 2D and 3D shapes in a practical and engaging way. The game allows users to click on different shapes and view important properties such as area, perimeter, and volume.
 
 This project focuses on combining learning with programming by implementing all major Core Java and Object-Oriented Programming concepts in a real-world use case.
@@ -19,17 +19,17 @@ Key Features
 - Educational and beginner-friendly
 
  Shapes Implemented
-### 2D Shapes
+## 2D Shapes
 - Circle  
 - Rectangle  
 - Square  
 
-### 3D Shapes
+## 3D Shapes
 - Sphere  
 - Cube  
 - Cylinder  
 
-## 🛠️ Technologies Used
+## Technologies Used
 **Core Java**, including:
 - Class & Object  
 - Constructors  
